@@ -37,7 +37,8 @@ async function fetchKunna(timeStart, timeEnd) {
             group_by: "device_id"
         },
         filters: [
-            { field: "device_id", values: [process.env.KUNNA_ALIAS] }
+            { field: "device_id", values: [process.env.KUNNA_ALIAS] },
+            { field: "magnitude", values: ["electricityfacility"] }
         ],
         export_format: "json"
     };
